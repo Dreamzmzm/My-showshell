@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>游戏 · 你的名字的涂鸦本</title>
+  <meta name="description" content="小游戏介绍与试玩入口，点开链接就能玩。">
+  <meta name="theme-color" content="#f8f1df">
+  <meta property="og:title" content="游戏机 · 你的名字">
+  <meta property="og:description" content="插上电源，来玩一会儿。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top" data-page="games">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <div class="nav-shell">
+        <a class="brand" href="index.html" aria-label="回到首页">
+          <span class="brand-mark" aria-hidden="true">✎</span>
+          <span class="brand-text">
+            <b data-site="name">你的名字</b>
+            <small>Doodle Portfolio</small>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+          <a href="index.html"><sup>01</sup>首页</a>
+          <a href="works.html"><sup>02</sup>作品</a>
+          <a href="games.html" aria-current="page"><sup>03</sup>游戏</a>
+          <a href="end.html"><sup>04</sup>旅程</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <noscript>
+    <p class="noscript-note">游戏机需要 JavaScript 才能通电，开启后再来投币吧 ✎</p>
+  </noscript>
+
+  <main id="main">
+    <section class="page-head wrap" aria-labelledby="games-title">
+      <div data-reveal>
+        <div class="page-head__meta">
+          <span class="page-stamp">NO. 03 / 04</span>
+          <span class="page-stamp">ARCADE ROOM</span>
+        </div>
+        <p class="kicker">PLAYGROUND / 游戏机</p>
+        <h1 id="games-title">插上电源，<br>来玩<span class="accent">一会儿</span>。</h1>
+        <p class="page-head__desc">
+          这里会放我做的小游戏：玩法介绍、一句话卖点，点「开始游戏」就能在新标签页里玩。
+        </p>
+      </div>
+
+      <div class="page-doodle" aria-hidden="true" data-reveal style="--delay:120ms">
+        <span class="doodle" data-doodle="gamepad"></span>
+        <span class="page-doodle__note">1 PLAYER · START<br>请自备快乐</span>
+        <span class="doodle page-doodle__scribble" data-doodle="arrow"></span>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="games-title">
+      <div class="arcade-meta">
+        <span class="insert-coin">INSERT COIN</span>
+        <span>PLAYER 01</span>
+        <span id="gameCount">共 0 台 · 0 台可玩</span>
+      </div>
+
+      <div class="games-grid" id="gamesGrid"></div>
+
+      <div class="arcade-note" data-reveal>
+        <span class="doodle" data-doodle="gamepad" aria-hidden="true"></span>
+        <p>友情提示：部分 WebGL 游戏在电脑上体验更完整，手机也能打开，但键盘可能会闹脾气。遇到加载慢的时候，先给自己倒杯水。</p>
+      </div>
+
+      <div class="page-next" data-reveal>
+        <p class="page-next__text">
+          接下来
+          <strong>看看我是怎么走到这里的</strong>
+        </p>
+        <a class="page-next__link" href="end.html">
+          去旅程
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <p class="footer-note">
+          <span class="doodle" data-doodle="heart" aria-hidden="true"></span>
+          用代码、咖啡和一点涂鸦手工制作 · <span data-year>2026</span>
+        </p>
+        <div class="footer-links">
+          <a href="index.html">回到首页</a>
+          <a href="#top">回到顶部 ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>作品 · 你的名字的涂鸦本</title>
+  <meta name="description" content="Unity 作品集：特效、场景、小游戏原型，点开封面即可观看视频。">
+  <meta name="theme-color" content="#f8f1df">
+  <meta property="og:title" content="作品 · 你的名字">
+  <meta property="og:description" content="把做过的东西，摆出来给你看。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top" data-page="works">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <div class="nav-shell">
+        <a class="brand" href="index.html" aria-label="回到首页">
+          <span class="brand-mark" aria-hidden="true">✎</span>
+          <span class="brand-text">
+            <b data-site="name">你的名字</b>
+            <small>Doodle Portfolio</small>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+          <a href="index.html"><sup>01</sup>首页</a>
+          <a href="works.html" aria-current="page"><sup>02</sup>作品</a>
+          <a href="games.html"><sup>03</sup>游戏</a>
+          <a href="end.html"><sup>04</sup>旅程</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <noscript>
+    <p class="noscript-note">作品墙需要 JavaScript 才能铺开，开启后再来看看吧 ✎</p>
+  </noscript>
+
+  <main id="main">
+    <section class="page-head wrap" aria-labelledby="works-title">
+      <div data-reveal>
+        <div class="page-head__meta">
+          <span class="page-stamp">NO. 02 / 04</span>
+          <span class="page-stamp">SHOWREEL</span>
+        </div>
+        <p class="kicker">WORKS / 作品</p>
+        <h1 id="works-title">把做过的东西，<br>摆出来给你<span class="accent">看</span>。</h1>
+        <p class="page-head__desc">
+          这里会放我的 Unity 作品：特效、场景、小游戏原型。
+          点开任意一张封面就能看视频，下面还有源码仓库和 B 站链接。
+        </p>
+      </div>
+
+      <div class="page-doodle" aria-hidden="true" data-reveal style="--delay:120ms">
+        <span class="doodle" data-doodle="camera"></span>
+        <span class="page-doodle__note">PLAY · PAUSE · REPLAY<br>手绘放映中</span>
+        <span class="doodle page-doodle__scribble" data-doodle="arrow"></span>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="works-title">
+      <div class="works-toolbar">
+        <div class="filters" id="workFilters" role="group" aria-label="按类别筛选作品">
+          <button class="filter is-active" type="button" aria-pressed="true">全部</button>
+        </div>
+        <p class="work-count" id="workCount" aria-live="polite">共 0 支</p>
+      </div>
+
+      <div class="work-grid" id="worksGrid"></div>
+      <div class="works-empty" id="worksEmpty" hidden>这一格还空着，换个标签看看吧。</div>
+
+      <div class="showreel-note" data-reveal>
+        <span class="doodle" data-doodle="bolt" aria-hidden="true"></span>
+        <p>小提示：作品不会自动播放，点开封面才会开始；长视频会直接放 B 站的高清版本。建议戴耳机，爆炸声会更好听一点。</p>
+      </div>
+
+      <div class="page-next" data-reveal>
+        <p class="page-next__text">
+          接下来
+          <strong>插上电源，玩点小游戏</strong>
+        </p>
+        <a class="page-next__link" href="games.html">
+          去游戏机
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="work-dialog" id="workDialog" aria-labelledby="dialogTitle" aria-describedby="dialogDesc">
+    <div class="dialog-card">
+      <button class="dialog-close" id="dialogClose" type="button" aria-label="关闭作品详情">✕</button>
+      <div class="dialog-media" id="dialogMedia"></div>
+      <div class="dialog-info">
+        <p class="dialog-meta" id="dialogMeta"></p>
+        <h2 class="dialog-title" id="dialogTitle">作品标题</h2>
+        <p class="dialog-desc" id="dialogDesc"></p>
+        <ul class="tags dialog-tags" id="dialogTags"></ul>
+        <div class="dialog-links" id="dialogLinks" hidden></div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <p class="footer-note">
+          <span class="doodle" data-doodle="heart" aria-hidden="true"></span>
+          用代码、咖啡和一点涂鸦手工制作 · <span data-year>2026</span>
+        </p>
+        <div class="footer-links">
+          <a href="index.html">回到首页</a>
+          <a href="#top">回到顶部 ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
